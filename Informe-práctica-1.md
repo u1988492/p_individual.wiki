@@ -1,0 +1,1 @@
+En esta práctica hemos creado un repositorio de github para la primera práctica de la asignatura. Hemos creado un token personal desde los ajustes de Github, accediendo a los ajustes de desarrollador.
