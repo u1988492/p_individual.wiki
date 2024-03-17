@@ -1,0 +1,3 @@
+En esta práctica hemos hecho un juego de cartas de memoria. El juego tiene una página principal, un menú de opciones y una pantalla de juego. Las opciones de salir del juego y de acceder a la última partida guardada aún no han sido implementadas. 
+
+En el menú de opciones se puede ajustar el número de parejas de cartas con las que se quieren jugar, y el nivel de dificultad que puede ser bajo, normal o fácil. Según el nivel, se restan 10, 15 o 25 puntos por pareja incorrecta. 
